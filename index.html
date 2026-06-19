@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Hassan Seyyad - B.Tech Computer Science Student, Video Editor, Social Media Manager & Data Entry Specialist based in Trivandrum, Kerala." />
+  <meta name="keywords" content="Hassan Seyyad, Video Editor, Social Media Manager, Data Entry, Computer Science, Trivandrum, Kerala" />
+  <meta property="og:title" content="Hassan Seyyad | Portfolio" />
+  <meta property="og:description" content="Motivated B.Tech CS student with 3 years of experience in video editing, data entry, and social media management." />
+  <title>Hassan Seyyad | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">HS<span class="dot">.</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+      <div class="particles" id="particles"></div>
+    </div>
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Available for Opportunities
+        </div>
+        <h1 class="hero-title">
+          Hi, I'm <span class="gradient-text">Hassan</span><br/>
+          <span class="typewriter" id="typewriter"></span>
+        </h1>
+        <p class="hero-description">
+          Motivated B.Tech Computer Science student with <strong>3 years of hands-on experience</strong> in video editing, social media management, and data entry. Based in Trivandrum, Kerala — passionate about creating impactful digital content.
+        </p>
+        <div class="hero-cta">
+          <a href="#contact" class="btn btn-primary" id="hero-contact-btn">
+            <i class="fas fa-paper-plane"></i> Get In Touch
+          </a>
+          <a href="#projects" class="btn btn-outline" id="hero-projects-btn">
+            <i class="fas fa-briefcase"></i> View Work
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-number">3+</span>
+            <span class="stat-label">Years Exp.</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-number">8+</span>
+            <span class="stat-label">Skills</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-number">2</span>
+            <span class="stat-label">Languages</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="avatar-ring">
+          <div class="avatar-glow"></div>
+          <img src="avatar.png" alt="Hassan Seyyad" class="avatar-img" id="hero-avatar" />
+          <div class="avatar-badge-skill badge-video">
+            <i class="fas fa-film"></i> Video Editor
+          </div>
+          <div class="avatar-badge-skill badge-social">
+            <i class="fas fa-hashtag"></i> Social Media
+          </div>
+          <div class="avatar-badge-skill badge-data">
+            <i class="fas fa-database"></i> Data Entry
+          </div>
+        </div>
+      </div>
+    </div>
+    <a href="#skills" class="scroll-indicator" aria-label="Scroll down">
+      <i class="fas fa-chevron-down"></i>
+    </a>
+  </section>
+
+  <!-- ===== SKILLS SECTION ===== -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I Know</span>
+        <h2 class="section-title">Skills & <span class="gradient-text">Expertise</span></h2>
+        <p class="section-subtitle">A blend of creative and technical abilities developed through real-world experience.</p>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-card" data-skill="video">
+          <div class="skill-icon-wrap">
+            <i class="fas fa-film skill-icon"></i>
+          </div>
+          <h3>Video Editing</h3>
+          <p>Editing promotional and product videos with a creative eye for storytelling and brand identity.</p>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar-label"><span>Proficiency</span><span>90%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+          </div>
+        </div>
+
+        <div class="skill-card" data-skill="social">
+          <div class="skill-icon-wrap">
+            <i class="fas fa-share-alt skill-icon"></i>
+          </div>
+          <h3>Social Media Management</h3>
+          <p>Creating and scheduling content to improve online presence, engagement, and brand visibility.</p>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar-label"><span>Proficiency</span><span>85%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+          </div>
+        </div>
+
+        <div class="skill-card" data-skill="data">
+          <div class="skill-icon-wrap">
+            <i class="fas fa-database skill-icon"></i>
+          </div>
+          <h3>Data Entry</h3>
+          <p>Accurate and efficient data management with organised record-keeping and digital file maintenance.</p>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar-label"><span>Proficiency</span><span>95%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+          </div>
+        </div>
+
+        <div class="skill-card" data-skill="typing">
+          <div class="skill-icon-wrap">
+            <i class="fas fa-keyboard skill-icon"></i>
+          </div>
+          <h3>Fast & Accurate Typing</h3>
+          <p>High-speed typing with precision, ensuring quick and error-free document creation.</p>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar-label"><span>Proficiency</span><span>88%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+          </div>
+        </div>
+
+        <div class="skill-card" data-skill="communication">
+          <div class="skill-icon-wrap">
+            <i class="fas fa-comments skill-icon"></i>
+          </div>
+          <h3>Communication Skills</h3>
+          <p>Fluent in English and Malayalam, with strong written and verbal communication abilities.</p>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar-label"><span>Proficiency</span><span>85%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+          </div>
+        </div>
+
+        <div class="skill-card" data-skill="computer">
+          <div class="skill-icon-wrap">
+            <i class="fas fa-laptop skill-icon"></i>
+          </div>
+          <h3>Basic Computer Operations</h3>
+          <p>Proficient in essential computing tasks, digital file management, and productivity tools.</p>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar-label"><span>Proficiency</span><span>80%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+          </div>
+        </div>
+
+        <div class="skill-card" data-skill="time">
+          <div class="skill-icon-wrap">
+            <i class="fas fa-clock skill-icon"></i>
+          </div>
+          <h3>Time Management</h3>
+          <p>Consistently meeting deadlines while balancing multiple responsibilities with efficiency.</p>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar-label"><span>Proficiency</span><span>90%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+          </div>
+        </div>
+
+        <div class="skill-card" data-skill="creativity">
+          <div class="skill-icon-wrap">
+            <i class="fas fa-palette skill-icon"></i>
+          </div>
+          <h3>Creativity & Content Editing</h3>
+          <p>Crafting engaging and visually appealing content that resonates with the target audience.</p>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar-label"><span>Proficiency</span><span>87%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="87"></div></div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Education & Personal -->
+      <div class="extra-cards">
+        <div class="extra-card education-card">
+          <div class="extra-card-header">
+            <i class="fas fa-graduation-cap"></i>
+            <h3>Education</h3>
+          </div>
+          <div class="edu-timeline">
+            <div class="edu-item current">
+              <div class="edu-dot"></div>
+              <div class="edu-content">
+                <span class="edu-year current-tag">2024 – 2028</span>
+                <h4>B.Tech in Computer Science & Engineering</h4>
+                <p>APJ Abdul Kalam Technological University (KTU)</p>
+              </div>
+            </div>
+            <div class="edu-item">
+              <div class="edu-dot"></div>
+              <div class="edu-content">
+                <span class="edu-year">Completed</span>
+                <h4>Higher Secondary Education (12th)</h4>
+                <p>Kerala State Board</p>
+              </div>
+            </div>
+            <div class="edu-item">
+              <div class="edu-dot"></div>
+              <div class="edu-content">
+                <span class="edu-year">Completed</span>
+                <h4>Secondary Education (10th)</h4>
+                <p>Kerala State Board</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="extra-card attributes-card">
+          <div class="extra-card-header">
+            <i class="fas fa-star"></i>
+            <h3>Personal Attributes</h3>
+          </div>
+          <div class="attributes-grid">
+            <div class="attr-tag"><i class="fas fa-fire"></i> Hardworking</div>
+            <div class="attr-tag"><i class="fas fa-bolt"></i> Quick Learner</div>
+            <div class="attr-tag"><i class="fas fa-users"></i> Team Player</div>
+            <div class="attr-tag"><i class="fas fa-lightbulb"></i> Creative</div>
+            <div class="attr-tag"><i class="fas fa-search"></i> Detail-Oriented</div>
+            <div class="attr-tag"><i class="fas fa-globe"></i> Malayalam</div>
+            <div class="attr-tag"><i class="fas fa-language"></i> English</div>
+            <div class="attr-tag"><i class="fas fa-graduation-cap"></i> CS Student</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS SECTION ===== -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">My Work</span>
+        <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+        <p class="section-subtitle">Real-world experience delivering results in marketing, content, and operations.</p>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card featured" id="project-promo-video">
+          <div class="project-glow"></div>
+          <div class="project-top">
+            <div class="project-icon-wrap">
+              <i class="fas fa-video"></i>
+            </div>
+            <span class="project-tag">Video Production</span>
+          </div>
+          <h3>Promotional Video Campaigns</h3>
+          <p>Conceptualized, shot, and edited a series of promotional and product videos for shop marketing, boosting customer engagement and brand awareness across multiple platforms.</p>
+          <div class="project-tech">
+            <span>Video Editing</span>
+            <span>Color Grading</span>
+            <span>Story Boarding</span>
+          </div>
+          <div class="project-links">
+            <a href="https://www.linkedin.com/in/hassan-seyyad-41401034a" target="_blank" class="project-link" id="project-1-linkedin">
+              <i class="fab fa-linkedin"></i> View on LinkedIn
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card" id="project-social-media">
+          <div class="project-glow"></div>
+          <div class="project-top">
+            <div class="project-icon-wrap">
+              <i class="fas fa-bullhorn"></i>
+            </div>
+            <span class="project-tag">Social Media</span>
+          </div>
+          <h3>Social Media Growth Strategy</h3>
+          <p>Managed and grew the shop's social media presence by creating engaging posts, stories, and reels — significantly improving online reach and follower engagement.</p>
+          <div class="project-tech">
+            <span>Content Creation</span>
+            <span>Analytics</span>
+            <span>Scheduling</span>
+          </div>
+          <div class="project-links">
+            <a href="https://www.linkedin.com/in/hassan-seyyad-41401034a" target="_blank" class="project-link" id="project-2-linkedin">
+              <i class="fab fa-linkedin"></i> View on LinkedIn
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card" id="project-data-system">
+          <div class="project-glow"></div>
+          <div class="project-top">
+            <div class="project-icon-wrap">
+              <i class="fas fa-table"></i>
+            </div>
+            <span class="project-tag">Data Management</span>
+          </div>
+          <h3>Digital Record Management System</h3>
+          <p>Designed and maintained an organized digital filing and data entry system for the shop, improving operational efficiency and data accuracy across all departments.</p>
+          <div class="project-tech">
+            <span>Data Entry</span>
+            <span>Spreadsheets</span>
+            <span>Organization</span>
+          </div>
+          <div class="project-links">
+            <a href="https://www.linkedin.com/in/hassan-seyyad-41401034a" target="_blank" class="project-link" id="project-3-linkedin">
+              <i class="fab fa-linkedin"></i> View on LinkedIn
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card" id="project-content-editing">
+          <div class="project-glow"></div>
+          <div class="project-top">
+            <div class="project-icon-wrap">
+              <i class="fas fa-pen-fancy"></i>
+            </div>
+            <span class="project-tag">Content Editing</span>
+          </div>
+          <h3>Content Editing & Copywriting</h3>
+          <p>Produced and edited digital content for promotions, customer communication, and online marketing, ensuring clear messaging and compelling visual storytelling.</p>
+          <div class="project-tech">
+            <span>Copywriting</span>
+            <span>Graphic Design</span>
+            <span>Branding</span>
+          </div>
+          <div class="project-links">
+            <a href="https://www.linkedin.com/in/hassan-seyyad-41401034a" target="_blank" class="project-link" id="project-4-linkedin">
+              <i class="fab fa-linkedin"></i> View on LinkedIn
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Work Experience Banner -->
+      <div class="experience-banner">
+        <div class="exp-icon"><i class="fas fa-briefcase"></i></div>
+        <div class="exp-info">
+          <h3>Video Editor & Data Entry Assistant</h3>
+          <p>Local Shop, Trivandrum, Kerala &nbsp;·&nbsp; <strong>3 Years</strong></p>
+        </div>
+        <a href="https://www.linkedin.com/in/hassan-seyyad-41401034a" target="_blank" class="btn btn-primary exp-btn" id="exp-linkedin-btn">
+          <i class="fab fa-linkedin"></i> LinkedIn Profile
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES SECTION ===== -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I Offer</span>
+        <h2 class="section-title">My <span class="gradient-text">Services</span></h2>
+        <p class="section-subtitle">Professional services tailored to help businesses grow their digital presence.</p>
+      </div>
+      <div class="services-grid">
+
+        <div class="service-card" id="service-video">
+          <div class="service-number">01</div>
+          <div class="service-icon"><i class="fas fa-film"></i></div>
+          <h3>Video Editing</h3>
+          <p>Professional video editing for promotions, product showcases, reels, and marketing campaigns. Includes color grading, transitions, and audio sync.</p>
+          <ul class="service-features">
+            <li><i class="fas fa-check"></i> Promotional Videos</li>
+            <li><i class="fas fa-check"></i> Social Media Reels</li>
+            <li><i class="fas fa-check"></i> Product Showcases</li>
+            <li><i class="fas fa-check"></i> Color Grading</li>
+          </ul>
+          <a href="#contact" class="service-cta">Get Started <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card featured-service" id="service-social">
+          <div class="service-badge">Most Popular</div>
+          <div class="service-number">02</div>
+          <div class="service-icon"><i class="fas fa-hashtag"></i></div>
+          <h3>Social Media Management</h3>
+          <p>End-to-end social media management including content planning, creation, scheduling, and performance tracking to grow your online presence.</p>
+          <ul class="service-features">
+            <li><i class="fas fa-check"></i> Content Strategy</li>
+            <li><i class="fas fa-check"></i> Post Creation & Design</li>
+            <li><i class="fas fa-check"></i> Scheduling & Analytics</li>
+            <li><i class="fas fa-check"></i> Audience Engagement</li>
+          </ul>
+          <a href="#contact" class="service-cta">Get Started <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card" id="service-data">
+          <div class="service-number">03</div>
+          <div class="service-icon"><i class="fas fa-database"></i></div>
+          <h3>Data Entry & Management</h3>
+          <p>Fast, accurate, and organised data entry services including record keeping, spreadsheet management, and digital file organisation.</p>
+          <ul class="service-features">
+            <li><i class="fas fa-check"></i> Data Entry & Typing</li>
+            <li><i class="fas fa-check"></i> Spreadsheet Management</li>
+            <li><i class="fas fa-check"></i> Digital Filing</li>
+            <li><i class="fas fa-check"></i> Record Accuracy</li>
+          </ul>
+          <a href="#contact" class="service-cta">Get Started <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card" id="service-content">
+          <div class="service-number">04</div>
+          <div class="service-icon"><i class="fas fa-pen-nib"></i></div>
+          <h3>Content Creation & Editing</h3>
+          <p>Creating compelling written and visual content for marketing materials, websites, and social media — crafted to engage your target audience.</p>
+          <ul class="service-features">
+            <li><i class="fas fa-check"></i> Copywriting</li>
+            <li><i class="fas fa-check"></i> Caption Writing</li>
+            <li><i class="fas fa-check"></i> Marketing Collateral</li>
+            <li><i class="fas fa-check"></i> Brand Messaging</li>
+          </ul>
+          <a href="#contact" class="service-cta">Get Started <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card" id="service-admin">
+          <div class="service-number">05</div>
+          <div class="service-icon"><i class="fas fa-tasks"></i></div>
+          <h3>Virtual Assistance</h3>
+          <p>Efficient administrative support including email handling, customer communication, document preparation, and general business operations.</p>
+          <ul class="service-features">
+            <li><i class="fas fa-check"></i> Email Management</li>
+            <li><i class="fas fa-check"></i> Customer Communication</li>
+            <li><i class="fas fa-check"></i> Document Preparation</li>
+            <li><i class="fas fa-check"></i> Admin Support</li>
+          </ul>
+          <a href="#contact" class="service-cta">Get Started <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card" id="service-typing">
+          <div class="service-number">06</div>
+          <div class="service-icon"><i class="fas fa-keyboard"></i></div>
+          <h3>Typing & Transcription</h3>
+          <p>High-speed and accurate typing services for documents, transcriptions, reports, and any written material with quick turnaround time.</p>
+          <ul class="service-features">
+            <li><i class="fas fa-check"></i> Document Typing</li>
+            <li><i class="fas fa-check"></i> Transcription</li>
+            <li><i class="fas fa-check"></i> Report Writing</li>
+            <li><i class="fas fa-check"></i> Fast Turnaround</li>
+          </ul>
+          <a href="#contact" class="service-cta">Get Started <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">Contact <span class="gradient-text">Me</span></h2>
+        <p class="section-subtitle">Have a project in mind or want to collaborate? I'd love to hear from you.</p>
+      </div>
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <h3>Let's Work Together</h3>
+          <p>I'm open to freelance projects, part-time opportunities, and collaborations. Whether it's video editing, social media, or data management — let's create something great!</p>
+
+          <div class="contact-items">
+            <a href="mailto:hassanseyyad2004@gmail.com" class="contact-item" id="contact-email">
+              <div class="contact-item-icon"><i class="fas fa-envelope"></i></div>
+              <div class="contact-item-info">
+                <span class="contact-label">Email</span>
+                <span class="contact-value">hassanseyyad2004@gmail.com</span>
+              </div>
+            </a>
+            <a href="tel:+919633799854" class="contact-item" id="contact-phone">
+              <div class="contact-item-icon"><i class="fas fa-phone"></i></div>
+              <div class="contact-item-info">
+                <span class="contact-label">Phone</span>
+                <span class="contact-value">+91 9633799854</span>
+              </div>
+            </a>
+            <div class="contact-item" id="contact-location">
+              <div class="contact-item-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div class="contact-item-info">
+                <span class="contact-label">Location</span>
+                <span class="contact-value">Trivandrum, Kerala, India</span>
+              </div>
+            </div>
+            <a href="https://www.linkedin.com/in/hassan-seyyad-41401034a" target="_blank" class="contact-item" id="contact-linkedin">
+              <div class="contact-item-icon linkedin-icon"><i class="fab fa-linkedin-in"></i></div>
+              <div class="contact-item-info">
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-value">hassan-seyyad-41401034a</span>
+              </div>
+            </a>
+          </div>
+
+          <div class="contact-social">
+            <a href="mailto:hassanseyyad2004@gmail.com" class="social-btn" id="social-gmail" aria-label="Email">
+              <i class="fas fa-envelope"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/hassan-seyyad-41401034a" target="_blank" class="social-btn" id="social-linkedin" aria-label="LinkedIn">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="tel:+919633799854" class="social-btn" id="social-phone" aria-label="Phone">
+              <i class="fas fa-phone"></i>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="e.g. John Smith" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="service">Service Interested In</label>
+            <select id="service" name="service">
+              <option value="">Select a service…</option>
+              <option value="video">Video Editing</option>
+              <option value="social">Social Media Management</option>
+              <option value="data">Data Entry & Management</option>
+              <option value="content">Content Creation & Editing</option>
+              <option value="admin">Virtual Assistance</option>
+              <option value="typing">Typing & Transcription</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Your Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project or enquiry…" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+          <div class="form-success" id="form-success">
+            <i class="fas fa-check-circle"></i> Message sent! I'll get back to you soon.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <span class="nav-logo">HS<span class="dot">.</span></span>
+        <p>Hassan Seyyad — B.Tech CS Student & Digital Creative</p>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p class="footer-copy">© 2024 Hassan Seyyad. All Rights Reserved. Made with <i class="fas fa-heart"></i> in Kerala.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
